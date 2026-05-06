@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Salon palette — warm, luxe, feminine */
+    --background: 35 38% 97%;        /* #FAF7F2 warm white */
+    --foreground: 25 35% 18%;        /* #3E2C1F dark chocolate */
+
+    --card: 28 38% 91%;              /* #F2E8DF blush card */
+    --card-foreground: 25 35% 18%;
+
+    --popover: 35 38% 97%;
+    --popover-foreground: 25 35% 18%;
+
+    --primary: 27 30% 55%;           /* #B08968 bronze */
+    --primary-foreground: 35 38% 97%;
+
+    --secondary: 28 38% 91%;         /* blush */
+    --secondary-foreground: 25 35% 18%;
+
+    --muted: 28 38% 91%;
+    --muted-foreground: 25 20% 35%;
+
+    --accent: 22 50% 80%;            /* #E8C5B0 powder rose */
+    --accent-foreground: 25 35% 18%;
+
+    --gold: 30 50% 65%;              /* #D4A574 gold CTA */
+    --gold-foreground: 25 35% 18%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 35 38% 97%;
+
+    --border: 22 50% 80%;            /* powder rose border */
+    --input: 22 50% 80%;
+    --ring: 27 30% 55%;
+
+    --radius: 1.5rem;
+
+    --sidebar-background: 35 38% 97%;
+    --sidebar-foreground: 25 35% 18%;
+    --sidebar-primary: 27 30% 55%;
+    --sidebar-primary-foreground: 35 38% 97%;
+    --sidebar-accent: 28 38% 91%;
+    --sidebar-accent-foreground: 25 35% 18%;
+    --sidebar-border: 22 50% 80%;
+    --sidebar-ring: 27 30% 55%;
+
+    --shadow-soft: 0 10px 30px -12px hsl(27 30% 55% / 0.18);
+    --shadow-lift: 0 18px 40px -16px hsl(27 30% 55% / 0.28);
+    --gradient-gold: linear-gradient(120deg, hsl(27 30% 55%) 0%, hsl(30 50% 65%) 50%, hsl(27 30% 55%) 100%);
+  }
+
+  .dark { /* unused, keep for shadcn */
+    --background: 35 38% 97%;
+    --foreground: 25 35% 18%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  h1, h2, h3, h4, h5 { @apply font-display; }
+}
+
+@layer components {
+  .gold-divider {
+    @apply h-px w-full;
+    background: linear-gradient(90deg, transparent 0%, hsl(var(--primary) / 0.4) 50%, transparent 100%);
+  }
+  .btn-gold-shimmer {
+    background-size: 200% 100%;
+    background-image: var(--gradient-gold);
+    transition: background-position 0.6s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    background-position: 0% 50%;
+  }
+  .btn-gold-shimmer:hover {
+    background-position: 100% 50%;
+    box-shadow: var(--shadow-lift);
+  }
+  .blob {
+    position: absolute;
+    border-radius: 50% 40% 60% 50% / 40% 50% 50% 60%;
+    filter: blur(40px);
+    opacity: 0.5;
+    pointer-events: none;
+  }
+}
