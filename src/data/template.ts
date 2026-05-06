@@ -1,146 +1,195 @@
-// Beauty Club — Нефтекамск
 export const TEMPLATE_DATA = {
   brand: {
-    name: "Beauty Club",
-    tagline: "Салон красоты — маникюр, брови, ресницы, косметология",
+    name: "Noorsulu",
+    tagline: "Hair Salon в Алматы",
   },
+  
+  contact: {
+    phone: "+77078328489",
+    whatsapp: "https://wa.me/77078328489",
+    instagram: "https://www.instagram.com/noorsulu",
+    address: "Алматы, проспект Назарбаева, 117, 1 этаж",
+    hours: "пн-вс 10:00-20:00",
+    rating: "4.9",
+    reviewsCount: "45+",
+    mapUrl: "https://2gis.kz/almaty/firm/70000001078364078",
+  },
+
   hero: {
-    eyebrow: "салон красоты Beauty Club",
-    headline: "Красота",
-    accentLine: "как образ жизни",
-    subheadline:
-      "Маникюр, брови, ресницы, косметология и визаж. Опытные мастера, уютная атмосфера, доступные цены. Запись онлайн — без звонков и очередей.",
-    rating: "4.3",
-    reviews: 16,
-    years: 5,
-    badge: "Онлайн-запись 24/7",
-    image:
-      "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80",
+    eyebrow: "Более 7 лет в Алматы",
+    headline: "Noorsulu",
+    accentLine: "Hair Salon",
+    subheadline: "Профессиональный уход за вашими волосами. Лучшие мастера города и премиум косметика Davines",
+    badge: "Рейтинг 4.9 на 2ГИС",
+    image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80",
   },
+
   services: [
-    { icon: "Sparkles", name: "Маникюр", desc: "Аппаратный маникюр, дизайн, покрытие гель-лак", price: "800" },
-    { icon: "Heart", name: "Педикюр", desc: "Аппаратный педикюр с покрытием", price: "1200" },
-    { icon: "Eye", name: "Брови и ресницы", desc: "Ламинирование бровей, окрашивание, межресничка", price: "1200" },
-    { icon: "Sparkles", name: "Косметология", desc: "Ультразвуковая чистка лица, уходы, пилинги", price: "1200" },
-    { icon: "Palette", name: "Визаж", desc: "Макияж на любой случай — вечерний, свадебный, дневной", price: "1200" },
-    { icon: "Crown", name: "Обучение", desc: "Курсы маникюра от мастера Люзии", price: "по запросу" },
+    { 
+      icon: "Scissors",
+      name: "Стрижка + укладка", 
+      desc: "Стрижка любой сложности с профессиональной укладкой",
+      price: "от 15 000 ₸"
+    },
+    { 
+      icon: "Palette",
+      name: "Окрашивание корней", 
+      desc: "Прикорневое окрашивание с профессиональными красителями",
+      price: "от 25 000 ₸"
+    },
+    { 
+      icon: "Sparkles",
+      name: "Сложное окрашивание", 
+      desc: "Балаяж, эйртач, мелирование — любые техники",
+      price: "от 100 000 ₸"
+    },
+    { 
+      icon: "Sun",
+      name: "Осветление Davines", 
+      desc: "Бережное осветление маслом премиум класса",
+      price: "50 000 ₸"
+    },
+    { 
+      icon: "Heart",
+      name: "Уход K18", 
+      desc: "Интенсивное восстановление структуры волос",
+      price: "от 25 000 ₸"
+    },
+    { 
+      icon: "Waves",
+      name: "Горячая завивка", 
+      desc: "Химическая завивка на цифровом аппарате",
+      price: "65 000 ₸"
+    },
   ],
+
   masters: [
     {
-      name: "Люзия",
-      specialty: "Маникюр · обучение",
-      years: "8+",
-      certs: "Мастер-преподаватель курсов маникюра",
-      photo: "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80",
+      name: "Имангали",
+      specialty: "Стрижки, сложные окрашивания",
+      years: "7+ лет",
+      certs: "Сертифицированный колорист Davines",
+      photo: "/images/masters/imangali.jpg",
+      instagram: "@imangali_noorsulu",
     },
     {
-      name: "Гульназ",
-      specialty: "Брови · ресницы",
-      years: "6",
-      certs: "Сертифицированный бровист",
-      photo: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80",
+      name: "Мика",
+      specialty: "Стрижки, укладки",
+      years: "5+ лет",
+      certs: "Эксперт по стрижкам",
+      photo: "/images/masters/mika.jpg",
+      instagram: "@mika_noorsulu",
     },
     {
-      name: "Екатерина",
-      specialty: "Визаж · макияж",
-      years: "5",
-      certs: "Дипломированный визажист",
-      photo: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=80",
+      name: "Нурсауле",
+      specialty: "Стрижки, окрашивания",
+      years: "6+ лет",
+      certs: "Колорист, стилист",
+      photo: "/images/masters/nursaule.jpg",
+      instagram: "@nursaule_noorsulu",
     },
     {
-      name: "Светлана",
-      specialty: "Маникюр",
-      years: "3",
-      certs: "Ученица мастера Люзии",
-      photo: "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=800&q=80",
+      name: "Айгуль",
+      specialty: "Окрашивания, уходы",
+      years: "7+ лет",
+      certs: "Эксперт по восстановлению волос",
+      photo: "/images/masters/aigul.jpg",
+      instagram: "@aigul_noorsulu",
     },
   ],
-  priceList: [
+
+  testimonials: [
     {
-      category: "Маникюр и педикюр",
-      items: [
-        { name: "Маникюр аппаратный", price: "800" },
-        { name: "Покрытие гель-лак", price: "1000" },
-        { name: "Педикюр", price: "1200" },
-      ],
+      author: "Диана",
+      text: "Хожу в этот салон уже более 7 лет. Самые лучшие мастера! Безумно радуют сервис и цены, а стрижки всегда идеальные",
+      rating: 5,
+      date: "Май 2026",
+      source: "2ГИС",
+      verified: true,
     },
     {
-      category: "Брови и ресницы",
-      items: [
-        { name: "Ламинирование бровей + окрашивание", price: "1200" },
-        { name: "Межресничка", price: "1500" },
-      ],
+      author: "Diana Mukhametkaliyeva",
+      text: "10/10 💘 Спасибо мастеру Имангали за прекрасную работу. Очень аккуратно, красиво и именно так, как я хотела. Отдельно понравились внимательность и приятная атмосфера",
+      rating: 5,
+      date: "5 мая 2026",
+      source: "2ГИС",
+      verified: true,
     },
     {
-      category: "Косметология",
-      items: [
-        { name: "Ультразвуковая чистка лица", price: "1200" },
-      ],
-    },
-  ],
-  priceNote:
-    "Финальная стоимость зависит от сложности работы и выбранного мастера. Точную цену мастер озвучивает на консультации.",
-  works: [
-    {
-      before: "https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=600&q=80",
-      after: "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=80",
-      caption: "Маникюр с покрытием гель-лак",
+      author: "Gulsim Ayat",
+      text: "Мастер Мика делает потрясающие стрижки! Именно так как мне надо! Всем рекомендую ее, сама ее нашла по рекомендации! Золотые ручки!",
+      rating: 5,
+      date: "4 мая 2026",
+      source: "2ГИС",
+      verified: true,
     },
     {
-      before: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80",
-      after: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=600&q=80",
-      caption: "Ламинирование бровей с окрашиванием",
+      author: "Гульназ Мукашева",
+      text: "Очень понравился салон Noorsulu! Уютно, чисто и вежливый персонал. Отдельное спасибо мастеру Айгуль — профессионал с лёгкой рукой, всё сделала аккуратно и красиво",
+      rating: 5,
+      date: "4 мая 2026",
+      source: "2ГИС",
+      verified: true,
     },
     {
-      before: "https://images.unsplash.com/photo-1512257221619-1d0fb5648f5a?auto=format&fit=crop&w=600&q=80",
-      after: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=600&q=80",
-      caption: "Ультразвуковая чистка лица",
-    },
-  ],
-  reviews: [
-    {
-      stars: 5,
-      text: "Посетила своего любимого мастера Люзию — потрясающая работа! Аккуратно, быстро и очень красиво. Рекомендую от души.",
-      initials: "Г",
-      name: "Гульназ",
-      detail: "Маникюр у Люзии",
-      date: "Яндекс Карты",
+      author: "Adina Ruslankyzy",
+      text: "Была у мастера Нурсауле, сделала мне очень красивую стрижку, очень довольна результатом 🥰☺️🫶🏻",
+      rating: 5,
+      date: "2 мая 2026",
+      source: "2ГИС",
+      verified: true,
     },
     {
-      stars: 5,
-      text: "Волшебное место, доступные цены. Особая благодарность Гульназ — профессионально и аккуратно, всегда ухожу довольной.",
-      initials: "ХГ",
-      name: "Ходжаева Г.",
-      detail: "Брови у Гульназ",
-      date: "Яндекс Карты",
-    },
-    {
-      stars: 5,
-      text: "Спасибо Люзие за обучение маникюру — мастер своего дела. Всё понятно, подробно и по делу. Очень довольна курсом!",
-      initials: "О",
-      name: "Олеся",
-      detail: "Обучение маникюру",
-      date: "Яндекс Карты",
-    },
-    {
-      stars: 5,
-      text: "Уютная атмосфера, приветливые мастера, качественный сервис. Записываюсь сюда регулярно — всегда отличный результат.",
-      initials: "К",
-      name: "Клиент Beauty Club",
-      detail: "Постоянный клиент",
-      date: "Яндекс Карты",
+      author: "Inzhu Togyzbay",
+      text: "Хожу стричься только сюда. Мастера все профессионалы, сам салон очень красивый, подход к каждому клиенту",
+      rating: 5,
+      date: "2 мая 2026",
+      source: "2ГИС",
+      verified: true,
     },
   ],
-  contacts: {
-    address: "г. Нефтекамск, Комсомольский просп., 46",
-    phone: "+7 (999) 130-89-16",
-    hours: "Ежедневно 09:00 — 22:00",
-    instagram: "@beautyclub",
-    twogis: "Яндекс Карты",
-    whatsapp: "79991308916",
+
+  gallery: [
+    {
+      image: "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80",
+      title: "Окрашивание",
+      category: "color"
+    },
+    {
+      image: "https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=80",
+      title: "Стрижка",
+      category: "cut"
+    },
+    {
+      image: "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=80",
+      title: "Укладка",
+      category: "style"
+    },
+    {
+      image: "https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=800&q=80",
+      title: "Сложное окрашивание",
+      category: "color"
+    },
+  ],
+
+  promo: {
+    title: "Акция мая!",
+    description: "Осветление маслом Davines + Стрижка + Укладка",
+    details: "Бережный уход, блеск и идеальная форма. Длина волос от 30 см до 55 см.",
+    price: "60 000 ₸",
+    oldPrice: "85 000 ₸",
+    badge: "Экономия 25 000 ₸",
+    participating_masters: ["Мика", "Улжан", "Нурсауле", "Имангали", "Арайлым"],
   },
-  booking: {
-    confirmMinutes: 5,
-    cancelHours: 3,
+
+  about: {
+    title: "О салоне Noorsulu",
+    description: "Мы работаем уже более 7 лет и создали команду профессионалов, которые любят своё дело. Используем только премиум косметику Davines и современные техники окрашивания.",
+    features: [
+      "Профессиональная косметика Davines",
+      "Опытные мастера с международными сертификатами",
+      "Индивидуальный подход к каждому клиенту",
+      "Уютная атмосфера в центре Алматы",
+    ],
   },
 };
