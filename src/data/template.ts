@@ -4,10 +4,11 @@ export const TEMPLATE_DATA = {
     tagline: "Hair Salon в Алматы",
   },
   
-  contact: {
+  contacts: {
     phone: "+77078328489",
     whatsapp: "https://wa.me/77078328489",
-    instagram: "https://www.instagram.com/noorsulu",
+    instagram: "@noorsulu",
+    twogis: "Noorsulu на 2ГИС",
     address: "Алматы, проспект Назарбаева, 117, 1 этаж",
     hours: "пн-вс 10:00-20:00",
     rating: "4.9",
@@ -21,6 +22,9 @@ export const TEMPLATE_DATA = {
     accentLine: "Hair Salon",
     subheadline: "Профессиональный уход за вашими волосами. Лучшие мастера города и премиум косметика Davines",
     badge: "Рейтинг 4.9 на 2ГИС",
+    rating: "4.9",
+    reviews: "45",
+    years: "7+",
     image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=80",
   },
 
@@ -69,7 +73,7 @@ export const TEMPLATE_DATA = {
       specialty: "Стрижки, сложные окрашивания",
       years: "7+ лет",
       certs: "Сертифицированный колорист Davines",
-      photo: "/images/masters/imangali.jpg",
+      photo: "/images/masters/imangali.jpe",
       instagram: "@imangali_noorsulu",
     },
     {
@@ -77,7 +81,7 @@ export const TEMPLATE_DATA = {
       specialty: "Стрижки, укладки",
       years: "5+ лет",
       certs: "Эксперт по стрижкам",
-      photo: "/images/masters/mika.jpg",
+      photo: "/images/masters/mika.jpe",
       instagram: "@mika_noorsulu",
     },
     {
@@ -85,7 +89,7 @@ export const TEMPLATE_DATA = {
       specialty: "Стрижки, окрашивания",
       years: "6+ лет",
       certs: "Колорист, стилист",
-      photo: "/images/masters/nursaule.jpg",
+      photo: "/images/masters/nursaule.jpe",
       instagram: "@nursaule_noorsulu",
     },
     {
@@ -93,7 +97,7 @@ export const TEMPLATE_DATA = {
       specialty: "Окрашивания, уходы",
       years: "7+ лет",
       certs: "Эксперт по восстановлению волос",
-      photo: "/images/masters/aigul.jpg",
+      photo: "/images/masters/aigul.jpe",
       instagram: "@aigul_noorsulu",
     },
   ],
